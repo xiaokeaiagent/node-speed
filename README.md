@@ -1,3 +1,5 @@
+<img width="1220" height="2501" alt="node-speed-screenshot2" src="https://github.com/user-attachments/assets/85aa3697-4586-45a6-91d9-2b123cdfa2ae" />
+<img width="1220" height="2500" alt="node-speed-screenshot1" src="https://github.com/user-attachments/assets/c801d1d3-04d2-4b5d-aa32-00ac82045388" />
 # 节点测速
 
 **连上节点测真实速度，粘贴一堆节点测延迟挑最快。**
